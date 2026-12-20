@@ -1,6 +1,6 @@
 {
   "name": "qris-payload-kit",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lightweight Node.js utility to parse EMVCo QRIS TLV payloads, validate CRC16-CCITT checksums, and build dynamic QRIS payloads.",
   "main": "./src/index.js",
   "scripts": {

@@ -23,6 +23,10 @@ function calculateCrc16(input) {
 
 /**
  * Validates EMVCo QRIS payload ending with tag "6304" + 4 hex characters.
+ *
+ * Perbaikan (2026-12-20): dulu memakai lastIndexOf('6304') — kalau nilai CRC
+ * kebetulan "6304", posisi tag jadi salah dan payload VALID ditolak (false negative).
+ * Sekarang field CRC selalu dibaca dari 8 karakter terakhir, tanpa pencarian.
  * @param {string} payload
  * @returns {boolean}
  */
@@ -30,14 +34,11 @@ function verifyCrc16(payload) {
   const str = String(payload || '').trim();
   if (str.length < 8) return false;
 
-  const crcTagIndex = str.lastIndexOf('6304');
-  if (crcTagIndex === -1 || crcTagIndex + 8 !== str.length) {
-    return false;
-  }
+  // 8 karakter terakhir = tag "63" + length "04" + 4 karakter CRC
+  if (str.slice(-8, -4) !== '6304') return false;
 
-  const withoutCrcValue = str.slice(0, crcTagIndex + 4);
-  const providedCrc = str.slice(crcTagIndex + 4).toUpperCase();
-  const expectedCrc = calculateCrc16(withoutCrcValue);
+  const providedCrc = str.slice(-4).toUpperCase();
+  const expectedCrc = calculateCrc16(str.slice(0, -4));
 
   return providedCrc === expectedCrc;
 }

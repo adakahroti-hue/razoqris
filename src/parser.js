@@ -25,6 +25,12 @@ function parseTlv(raw) {
     cursor = valueEnd;
   }
 
+  // Perbaikan (2026-12-20): sisa karakter di ekor dulu diabaikan diam-diam.
+  // Payload TLV yang benar harus terbaca habis, jadi sisa = error.
+  if (cursor !== str.length) {
+    throw new Error(`Invalid TLV: ${str.length - cursor} karakter tersisa di posisi ${cursor} (tag "${str.slice(cursor, cursor + 2)}").`);
+  }
+
   return items;
 }
 
