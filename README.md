@@ -79,4 +79,4 @@ console.log('Dynamic CRC valid:', verifyCrc16(dynamicQris)); // true
 
 ## License
 
-MIT — Created by **Chevy Tafsir Alamsyach ([PoietesDev](https://github.com/PoietesDev))**; kini dirawat di **[razoqris](https://github.com/adakahroti-hue/razoqris)**.
+MIT — Created by **Aldy Razor ([razoqris](https://github.com/adakahroti-hue/razoqris))**, based on the original work by **Chevy Tafsir Alamsyach ([PoietesDev](https://github.com/PoietesDev))**.

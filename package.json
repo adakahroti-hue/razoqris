@@ -16,7 +16,10 @@
     "payment",
     "nodejs"
   ],
-  "author": "Chevy Tafsir Alamsyach <PoietesDev>",
+  "author": {
+    "name": "Aldy Razor",
+    "url": "https://github.com/adakahroti-hue"
+  },
   "license": "MIT",
   "type": "commonjs"
 }

@@ -92,4 +92,4 @@ razoqris/
 
 ## Lisensi
 
-MIT — Dibuat oleh **Chevy Tafsir Alamsyach ([PoietesDev](https://github.com/PoietesDev))**; kini dirawat di **[razoqris](https://github.com/adakahroti-hue/razoqris)**.
+MIT — Dibuat oleh **Aldy Razor ([razoqris](https://github.com/adakahroti-hue/razoqris))**, berdasarkan karya asli **Chevy Tafsir Alamsyach ([PoietesDev](https://github.com/PoietesDev))**.
