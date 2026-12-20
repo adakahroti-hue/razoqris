@@ -38,7 +38,7 @@ qris-payload-kit/
 ## Quick Start
 
 ```bash
-git clone https://github.com/PoietesDev/qris-payload-kit.git
+git clone https://github.com/adakahroti-hue/razoqris.git
 cd qris-payload-kit
 npm test
 ```
