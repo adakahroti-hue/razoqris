@@ -86,6 +86,6 @@ assert.strictEqual(verifyCrc16(payloadCrc6304), true, 'Payload valid dengan CRC 
 // 10. Sisa karakter di ekor payload harus error, bukan diabaikan diam-diam
 assert.throws(() => parseTlv('000201010211XYZ'), /tersisa/, 'Sisa karakter TLV harus memicu error');
 
-console.log('Semua assertion qris-payload-kit lulus!');
+console.log('Semua assertion RazoQRIS lulus!');
 console.log('Static QRIS :', staticQris);
 console.log('Dynamic QRIS:', dynamicQris);

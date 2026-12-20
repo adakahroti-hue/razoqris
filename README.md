@@ -1,4 +1,4 @@
-# qris-payload-kit
+# RazoQRIS
 
 > 🇮🇩 **Bahasa Indonesia:** Read the step-by-step learning guide in **[README.id.md](./README.id.md)**.
 
@@ -19,7 +19,7 @@ A lightweight, zero-dependency Node.js utility to parse EMVCo QRIS TLV payloads,
 ## Project Structure
 
 ```text
-qris-payload-kit/
+razoqris/
 ├── .gitignore
 ├── package.json
 ├── README.md
@@ -39,7 +39,7 @@ qris-payload-kit/
 
 ```bash
 git clone https://github.com/adakahroti-hue/razoqris.git
-cd qris-payload-kit
+cd razoqris
 npm test
 ```
 
@@ -79,4 +79,4 @@ console.log('Dynamic CRC valid:', verifyCrc16(dynamicQris)); // true
 
 ## License
 
-MIT — Created by **Chevy Tafsir Alamsyach ([PoietesDev](https://github.com/PoietesDev))**.
+MIT — Created by **Chevy Tafsir Alamsyach ([PoietesDev](https://github.com/PoietesDev))**; kini dirawat di **[razoqris](https://github.com/adakahroti-hue/razoqris)**.

@@ -1,4 +1,4 @@
-# qris-payload-kit (Panduan Belajar Bahasa Indonesia)
+# RazoQRIS (Panduan Belajar Bahasa Indonesia)
 
 > 🇬🇧 **English Version:** Read the English documentation in **[README.md](./README.md)**.
 
@@ -42,7 +42,7 @@ Bagian `6304` diikuti **4 karakter heksadesimal** di ujung string QRIS adalah **
 ## Struktur File di Repositori Ini
 
 ```text
-qris-payload-kit/
+razoqris/
 ├── .gitignore
 ├── package.json
 ├── README.md
@@ -63,7 +63,7 @@ qris-payload-kit/
 1. **Clone proyek dan masuk ke foldernya:**
    ```bash
    git clone https://github.com/adakahroti-hue/razoqris.git
-   cd qris-payload-kit
+   cd razoqris
    ```
 
 2. **Jalankan skrip uji coba (`test/demo.js`):**
@@ -92,4 +92,4 @@ qris-payload-kit/
 
 ## Lisensi
 
-MIT — Dibuat oleh **Chevy Tafsir Alamsyach ([PoietesDev](https://github.com/PoietesDev))**.
+MIT — Dibuat oleh **Chevy Tafsir Alamsyach ([PoietesDev](https://github.com/PoietesDev))**; kini dirawat di **[razoqris](https://github.com/adakahroti-hue/razoqris)**.
